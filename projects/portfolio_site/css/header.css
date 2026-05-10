@@ -1,0 +1,22 @@
+header{
+    background : var(--color--light);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 1rem 5%;
+}
+.logo{
+    color:var(--color-primary);
+    font-size:1.5 rem;
+    font-weight: bold;
+}
+nav  a { 
+    /* muốn đổi mà/u sắc trong thẻ a thì phải chỉ đích danh nó  */
+    color: var(--color-text); 
+    text-decoration: none;/* xóa dấu gạch chân dưới thanh menu thật */
+    margin-left:2rem;
+    font-weight: 500;
+}
