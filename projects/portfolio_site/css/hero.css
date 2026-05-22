@@ -1,0 +1,47 @@
+.hero {
+    min-height: 100vh; /* Chiều cao toàn màn hình */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* Hiệu ứng màu nền loang (gradient) */
+    background: linear-gradient(135deg, var(--color-light) 0%, #e0e7ff 100%);
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem; /* Desktop size */
+    color: var(--color-dark);
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: var(--color-text);
+    margin-bottom: 2rem;
+}
+
+/* Kiểu dáng cho nút bấm (CTA Button) */
+.cta-button {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px) scale(1.05); /* Bay lên nhẹ khi di chuột vào */
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+    background-color: var(--color-secondary);
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
