@@ -1,0 +1,65 @@
+/* Thiết lập thanh Header cố định */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--color-light);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+}
+
+/* Kiểu dáng Logo */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+/* Kiểu dáng Navigation */
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: var(--color-primary);
+}
+
+/* Ẩn checkbox và icon menu trên màn hình máy tính */
+.menu-toggle, .menu-icon {
+    display: none;
+}
+
+/* CSS cho màn hình Mobile (< 768px) */
+@media (max-width: 768px) {
+    .menu-icon {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+    
+    .nav-menu {
+        display: none; /* Ẩn menu mặc định */
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--color-light);
+        padding: 1rem 0;
+        text-align: center;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Checkbox hack: Khi checkbox được check, hiển thị nav-menu */
+    .menu-toggle:checked ~ .nav-menu {
+        display: flex;
+    }
+}
