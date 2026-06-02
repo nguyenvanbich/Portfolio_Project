@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý Sinh viên K66</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Danh sách Sinh viên</h1>
+        <div class="statistics">
+            <p>Tổng số sinh viên: <span id="totalCount">0</span></p>
+            <p>Điểm trung bình lớp: <span id="averageScore">0</span></p>
+        </div>
+        <button id="btnAddNew" class="btn-main">Thêm sinh viên mới</button>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Mã SV</th>
+                    <th>Họ tên</th>
+                    <th>Ngày sinh</th>
+                    <th>Lớp</th>
+                    <th>Email</th>
+                    <th>Điểm TB</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody id="studentTableBody"></tbody>
+        </table>
+    </div>
+
+    <div id="studentModal" class="modal">
+        <div class="modal-content">
+            <h2 id="formTitle">Thêm sinh viên mới</h2>
+            <form id="studentForm">
+                <input type="hidden" id="editIndex">
+                <input type="text" id="studentId" placeholder="Mã sinh viên" required>
+                <input type="text" id="fullName" placeholder="Họ và tên" required>
+                <input type="date" id="dob" required>
+                <input type="text" id="className" placeholder="Lớp học" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="number" id="gpa" placeholder="Điểm trung bình" step="0.1" min="0" max="10" required>
+                <div class="form-actions">
+                    <button type="submit" class="btn-save">Lưu</button>
+                    <button type="button" id="btnCancel" class="btn-cancel">Hủy</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

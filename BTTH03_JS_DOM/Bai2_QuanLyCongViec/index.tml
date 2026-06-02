@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý Công việc cá nhân</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My Tasks</h1>
+        
+        <div class="stats-container">
+            <div class="stat-box">Tổng: <span id="totalTasks">0</span></div>
+            <div class="stat-box done">Đã xong: <span id="doneTasks">0</span></div>
+            <div class="stat-box pending">Chưa xong: <span id="pendingTasks">0</span></div>
+        </div>
+
+        <button id="btnOpenModal" class="btn-add">+ Thêm công việc</button>
+
+        <div id="taskContainer" class="task-grid">
+            </div>
+    </div>
+
+    <div id="taskModal" class="modal">
+        <div class="modal-content">
+            <h2 id="modalTitle">Thêm công việc mới</h2>
+            <form id="taskForm">
+                <input type="hidden" id="editIndex">
+                <div class="form-group">
+                    <label>Tiêu đề:</label>
+                    <input type="text" id="taskTitle" required>
+                </div>
+                <div class="form-group">
+                    <label>Mô tả ngắn:</label>
+                    <textarea id="taskDesc" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Hạn hoàn thành:</label>
+                    <input type="date" id="deadline" required>
+                </div>
+                <div class="form-group">
+                    <label>Mức ưu tiên:</label>
+                    <select id="priority">
+                        <option value="Cao">Cao</option>
+                        <option value="Trung bình">Trung bình</option>
+                        <option value="Thấp">Thấp</option>
+                    </select>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn-save">Lưu lại</button>
+                    <button type="button" id="btnClose" class="btn-close">Đóng</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
